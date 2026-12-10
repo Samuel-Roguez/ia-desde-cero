@@ -30,6 +30,16 @@ de Facebook, Instagram y WhatsApp. Son productos distintos.
 6. **Crea una cuenta Meta** (no hace falta tener Facebook ni Instagram) y
    confirma que tienes 18 años o más.
 
+### Código de invitación (opcional)
+
+Si te registras, puedes canjear un código de invitación en Ajustes durante
+las primeras 48 horas: en la app, Ajustes → Redeem token; en la web,
+Ajustes → General → Uso → Redeem invite code.
+
+El mío es 27761C (https://muse.ai/join). Transparencia: si lo canjeas,
+Muse nos da tokens extra a los dos (1.000 millones según mi pantalla de
+invitación). No es necesario para usar Muse ni cambia los precios.
+
 ## Planes y precios
 
 | Plan | Precio | Qué incluye |
