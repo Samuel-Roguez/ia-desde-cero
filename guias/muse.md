@@ -1,7 +1,8 @@
 # Muse — guía rápida para empezar
 
-> Última revisión: 9 de diciembre de 2026. Precios y disponibilidad verificados
-> en la documentación pública de Meta. Verifica el precio actual antes de pagar.
+> Última revisión: 10 de diciembre de 2026. Disponibilidad en España verificada
+> en el anuncio oficial de Meta del 7 de diciembre de 2026. Precios según la
+> ayuda pública de Meta: verifica el precio actual antes de pagar.
 
 ## Qué es
 
@@ -25,8 +26,8 @@ de Facebook, Instagram y WhatsApp. Son productos distintos.
    versión para Windows.
 4. **Chrome:** si quieres Muse en el lateral del navegador, instala la extensión
    oficial en [muse.ai/chrome-extension](https://muse.ai/chrome-extension).
-5. **WhatsApp:** en los países donde está disponible, también puedes hablar con
-   Muse directamente por WhatsApp.
+5. **WhatsApp:** en España también puedes hablar con Muse directamente por
+   WhatsApp, con la misma memoria que en la app.
 6. **Crea una cuenta Meta** (no hace falta tener Facebook ni Instagram) y
    confirma que tienes 18 años o más.
 
@@ -56,8 +57,10 @@ El uso se renueva cada semana; si llegas al límite, esperas al reinicio o
 subes de plan. Las suscripciones se renuevan cada mes y se cancelan en la
 misma plataforma donde las compraste (App Store, Google Play o web).
 
-**Disponibilidad (diciembre de 2026):** solo en Estados Unidos, Canadá, Japón
-y Singapur. Si no estás en uno de esos países, la app no te dejará registrarte.
+**Disponibilidad (diciembre de 2026):** en España desde el 7 de diciembre de
+2026, para mayores de 18 años, en iOS, Android, muse.ai y WhatsApp (anuncio
+oficial de Meta para España). En otros países, comprueba la disponibilidad
+antes de registrarte: el despliegue es por países y cambia cada mes.
 
 ## Qué puedes conectar
 
@@ -77,8 +80,9 @@ decide si conectas más.
 
 ## Qué NO puede hacer
 
-- No funciona fuera de los países de lanzamiento. No hay truco oficial para
-  activarlo en otro país.
+- Solo funciona en los países donde Meta lo ha lanzado (en España, desde el
+  7 de diciembre de 2026). No hay truco oficial para activarlo en otro país:
+  los atajos con VPN o cuentas de otros países dan problemas después.
 - No hace nada delicado sin tu aprobación: enviar, pagar, borrar o compartir
   siempre pasa por ti.
 - No es infalible: puede equivocarse o malinterpretar un objetivo. Revisa lo
@@ -93,11 +97,14 @@ Son dos productos distintos. Meta AI (meta.ai) es un asistente de chat dentro
 de las apps de Meta. Muse (muse.ai) es el agente personal con ordenador propio.
 **Solución:** entra siempre por muse.ai y comprueba que la app diga "Muse".
 
-### 2. Intentar registrarse desde un país sin disponibilidad
-Si tu país no está en la lista, el registro no funcionará. Los atajos con VPN
-o cuentas de otros países dan problemas después (pagos, idioma, soporte).
-**Solución:** espera al lanzamiento oficial en tu país y usa mientras tanto
-otro asistente de este repo.
+### 2. Registrarse sin comprobar la disponibilidad en tu país
+Muse se despliega por países: llegó a la Unión Europea y a España el 7 de
+diciembre de 2026, pero puede no estar aún en el tuyo. Si tu país no está en
+la lista, el registro no funcionará, y los atajos con VPN o cuentas de otros
+países dan problemas después (pagos, idioma, soporte).
+**Solución:** comprueba primero si Muse está disponible en tu país; si no lo
+está, espera al lanzamiento oficial y usa mientras tanto otro asistente de
+este repo.
 
 ### 3. Añadir la tarjeta sin leer el límite del plan gratis
 El plan gratis tiene un límite semanal de uso. Si lo superas, el uso pasa a
@@ -123,7 +130,8 @@ fechas con este presupuesto") y revisa cada resultado antes de darlo por bueno.
 - Descarga para Mac: [ai.meta.com/muse/download](https://ai.meta.com/muse/download/)
 - Extensión de Chrome: [muse.ai/chrome-extension](https://muse.ai/chrome-extension)
 - Suscripciones: [muse.ai/subscriptions](https://muse.ai/subscriptions)
-- Ayuda de Meta sobre suscripciones de Muse (precios y disponibilidad)
+- [Anuncio oficial de Meta: Muse llega a España](https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/) (7 de diciembre de 2026: disponibilidad en España en iOS, Android, muse.ai y WhatsApp, mayores de 18 años)
+- Ayuda de Meta sobre suscripciones de Muse (precios)
 
 ---
 
