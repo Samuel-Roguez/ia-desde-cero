@@ -1,0 +1,34 @@
+# Comprobación semanal de enlaces
+#
+# Qué hace: comprueba con lychee (herramienta pública de código abierto) que
+# todos los enlaces de los archivos Markdown sigan vivos.
+# No usa secretos ni credenciales. No modifica ningún archivo.
+# Corre cada lunes a las 09:00 UTC y puede lanzarse a mano.
+name: Comprobar enlaces
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  comprobar-enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repo
+        uses: actions/checkout@v4
+
+      - name: Comprobar enlaces con lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --exclude-mail
+            README.md
+            guias/*.md
+            errores-comunes.md
+            fuentes-fiables.md
+            fuentes-mejores-practicas.md
+            MONITOREO.md
+          fail: true
