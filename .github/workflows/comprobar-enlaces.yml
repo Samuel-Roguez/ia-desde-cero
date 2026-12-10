@@ -4,6 +4,9 @@
 # todos los enlaces de los archivos Markdown sigan vivos.
 # No usa secretos ni credenciales. No modifica ningún archivo.
 # Corre cada lunes a las 09:00 UTC y puede lanzarse a mano.
+# Las acciones están fijadas por huella SHA (no por etiqueta) para que
+# nadie pueda cambiar su código sin que se note; Dependabot propone las
+# actualizaciones cuando salen versiones nuevas.
 name: Comprobar enlaces
 
 on:
@@ -16,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar el repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Comprobar enlaces con lychee
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: >-
             --verbose
