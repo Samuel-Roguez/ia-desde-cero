@@ -1,6 +1,6 @@
 # ChatGPT — guía rápida para empezar
 
-> Última revisión: 9 de diciembre de 2026. Precios verificados en la página
+> Última revisión: 10 de diciembre de 2026. Precios verificados en la página
 > oficial de OpenAI. Verifica el precio actual antes de pagar.
 
 ## Qué es
@@ -8,7 +8,7 @@
 ChatGPT es el asistente de **OpenAI**. Escribes o hablas y te responde, pero
 también trabaja con tus archivos, genera imágenes, investiga en la web y, en
 los planes de pago, ejecuta tareas como agente (modo Work) y programa código
-(Codex). Es el asistente más usado del mundo y la base sobre la que funciona
+(Codex). Es el asistente de referencia para mucha gente y la base sobre la que funciona
 **Dots** (ver la [guía de Dots](dots.md)).
 
 ## Instalación paso a paso
@@ -41,8 +41,9 @@ Los precios en la App Store pueden variar un poco por impuestos y comisiones.
 
 ## Qué puedes conectar
 
-Correo y calendario (desde Plus), Google Drive, Box, Dropbox y SharePoint,
-y miles de aplicaciones a través de plugins. Empieza conectando solo lo que
+Archivos de Box, Dropbox y SharePoint desde Go (en web); correo,
+calendario, Google Drive y el resto de plugins desde Plus, con miles de
+aplicaciones conectables. Empieza conectando solo lo que
 vayas a usar de verdad.
 
 ## Qué puede hacer
@@ -51,17 +52,21 @@ vayas a usar de verdad.
 - Trabajar con tus archivos (PDF, hojas de cálculo, presentaciones).
 - Generar y editar imágenes, y mantener conversaciones de voz.
 - Investigar en profundidad (deep research) con fuentes.
-- Ejecutar tareas como agente (modo Work) y programar (Codex), en Plus y Pro.
+- Ejecutar tareas como agente (modo Work) y programar (Codex): completos en
+  Plus y Pro; en Gratis y Go hay acceso limitado en la app de escritorio.
 - Crear proyectos y tareas programadas.
 
 ## Qué NO puede hacer
 
-- El modo agente no está en los planes Gratis ni Go: es de Plus en adelante.
+- El modo agente completo (Work en web, móvil y escritorio) es de Plus en
+  adelante. En Gratis y Go solo hay acceso limitado a Work en la app de
+  escritorio.
 - No tiene acceso a tus cuentas si no las conectas tú.
 - Puede equivocarse o inventar datos con total seguridad aparente. Verifica
   cifras, fechas y citas antes de usarlas.
 - Los tutoriales antiguos ya no valen: la app cambió mucho en 2026 (nueva app
-  de escritorio, los GPT personalizados pasaron a ser plugins).
+  de escritorio; los GPT personalizados se retiran el 11 de diciembre de
+  2026 y se migran a plugins).
 
 ## 5 errores típicos de principiante
 
@@ -72,10 +77,12 @@ cobran por lo mismo que es gratis.
 comprueba que el editor sea **OpenAI**.
 
 ### 2. Pagar Go esperando el modo agente
-Go es un plan barato para chatear más, no para delegar tareas. El modo agente
-(Work) empieza en Plus.
-**Solución:** si lo que quieres es que haga tareas por ti, el plan mínimo es
-Plus (20 $/mes). Prueba primero el gratis.
+Go es un plan barato para chatear más, no para delegar tareas. El modo
+agente completo (Work) empieza en Plus; en Go solo hay acceso limitado en la
+app de escritorio.
+**Solución:** si lo que quieres es que haga tareas por ti sin límites y en
+todas las plataformas, el plan mínimo es Plus (20 $/mes). Prueba primero el
+gratis.
 
 ### 3. Subir datos sensibles sin pensar
 Contraseñas, DNI, datos de clientes o documentos internos no deberían subirse

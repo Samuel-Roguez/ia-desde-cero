@@ -1,6 +1,6 @@
 # Fuentes de consulta para las mejores prácticas
 
-> Última revisión: 9 de diciembre de 2026. Lista curada por asistente.
+> Última revisión: 10 de diciembre de 2026. Lista curada por asistente.
 > Criterio: solo fuentes verificables — enlace oficial activo, autoría clara
 > y reputación comprobable. Si una fuente no pasa el filtro, no está en la
 > lista. Las fuentes oficiales van primero; después, terceros seguros.
@@ -28,7 +28,7 @@
   Descarga oficial de la app de escritorio para Mac.
 - **Extensión de Chrome** — [muse.ai/chrome-extension](https://muse.ai/chrome-extension) —
   Instalación de la extensión del navegador.
-- **Centro de ayuda de Meta** — [help.meta.com](https://help.meta.com) —
+- **Centro de ayuda de Meta** — [meta.com/help](https://www.meta.com/help/) —
   Soporte oficial y respuestas sobre cuentas y privacidad.
 
 ### Terceros verificados
@@ -84,7 +84,7 @@
   Planes de la suscripción de X y lo que incluye cada uno.
 - **Precios de xAI** — [x.ai/pricing](https://x.ai/pricing) — Precios de la
   API de Grok por token.
-- **Documentación de la API** — [docs.x.ai](https://docs.x.ai) — Referencia
+- **Documentación de la API** — [docs.grok.com](https://docs.grok.com) — Referencia
   oficial de la API de Grok para desarrolladores.
 - **Blog de xAI** — [x.ai/news](https://x.ai/news) — Anuncios oficiales de
   xAI sobre Grok y sus modelos.
@@ -102,9 +102,9 @@
 
 ### Oficiales
 
-- **Hermes Agent** — [hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com) —
+- **Hermes Agent** — [hermesagent.com](https://hermesagent.com) —
   Web oficial: qué es, descargas e instalación.
-- **Documentación de Hermes** — [hermes-agent.nousresearch.com/docs](https://hermes-agent.nousresearch.com/docs) —
+- **Documentación de Hermes** — [hermesagent.com/docs](https://hermesagent.com/docs) —
   Guías de instalación, configuración y uso.
 - **Código de Hermes** — [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) —
   Repositorio oficial (MIT): código, issues y novedades.

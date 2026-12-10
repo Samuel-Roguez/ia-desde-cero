@@ -1,6 +1,6 @@
 # Agentes locales — guía rápida para empezar
 
-> Última revisión: 9 de diciembre de 2026. Precios y requisitos verificados
+> Última revisión: 10 de diciembre de 2026. Precios y requisitos verificados
 > en las webs oficiales. Verifica la versión actual antes de instalar.
 
 ## Qué es un agente local
@@ -49,18 +49,20 @@ trabaja en una máquina en la nube.
 Hay dos formas oficiales:
 
 **Opción A — Hermes Desktop (lo fácil):** descarga el paquete desde la web
-oficial de Hermes. macOS (solo Apple Silicon) y Windows. El paquete instala
-la app de escritorio y la línea de comandos juntas.
+oficial de Hermes. macOS 13 o superior (solo Apple Silicon), Windows 11
+22H2 o superior y Linux (AppImage para Ubuntu 22.04 / Debian 12 o
+superior). El paquete instala la app de escritorio y la línea de comandos
+juntas.
 
 **Opción B — Instalador de una línea (solo terminal, Linux, macOS y WSL2):**
 
 ```bash
-curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+curl -fsSL https://hermesagent.com/install.sh | bash
 ```
 
 Para Windows sin escritorio, la documentación oficial incluye un instalador
 de PowerShell: síguelo desde la
-[documentación oficial](https://hermes-agent.nousresearch.com/docs) y léelo
+[documentación oficial](https://hermesagent.com/docs) y léelo
 antes de ejecutarlo.
 
 El instalador prepara su propio runtime (Python 3.14, Node.js, ripgrep,
@@ -196,8 +198,8 @@ que exige máxima calidad. No es una competición: se combinan.
 
 ## Fuentes oficiales
 
-- Hermes Agent: [hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com)
-- Documentación de Hermes: [hermes-agent.nousresearch.com/docs](https://hermes-agent.nousresearch.com/docs)
+- Hermes Agent: [hermesagent.com](https://hermesagent.com)
+- Documentación de Hermes: [hermesagent.com/docs](https://hermesagent.com/docs)
 - Código de Hermes: [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 - Ollama: [ollama.com](https://ollama.com) y biblioteca de modelos
   [ollama.com/library](https://ollama.com/library)

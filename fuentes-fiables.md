@@ -1,6 +1,6 @@
 # Fuentes fiables de skills y repos
 
-> Última revisión: 9 de diciembre de 2026. Estrellas y licencias comprobadas
+> Última revisión: 10 de diciembre de 2026. Estrellas y licencias comprobadas
 > en GitHub en esa fecha. Las estrellas miden popularidad, no seguridad: lee
 > siempre antes de instalar.
 
@@ -40,7 +40,7 @@ Antes de instalar nada, comprueba estos 5 puntos:
 - **Qué es:** el repositorio público de skills de referencia de Anthropic,
   la empresa que creó el formato.
 - **Por qué es fiable:** es la fuente que la propia documentación de Anthropic
-  nombra como origen de confianza. ≈200.000 estrellas (diciembre de 2026),
+  nombra como origen de confianza. 206.659 estrellas (10 de diciembre de 2026),
   mantenido por Anthropic, con commits recientes.
 - **Qué trae:** 19 skills, entre ellas `skill-creator` (para escribir tus
   propias skills), `mcp-builder`, `webapp-testing`, `frontend-design` y las
@@ -59,8 +59,9 @@ Antes de instalar nada, comprueba estos 5 puntos:
 - **Qué es:** un marco de trabajo completo para que tu agente de código
   trabaje como un equipo: primero pregunta y diseña, luego planifica, luego
   ejecuta con subagentes y revisa.
-- **Por qué es fiable:** 335.278 estrellas y 29.937 forks (verificado en
-  GitHub el 9 de diciembre de 2026), licencia MIT, 687 commits, 17 releases,
+- **Por qué es fiable:** 335.891 estrellas y 29.997 forks (verificado en
+  GitHub el 10 de diciembre de 2026), licencia MIT, más de 680 commits,
+  17 releases,
   mantenido activamente desde octubre de 2025. Está en los marketplaces
   oficiales de Claude Code, Codex, Cursor, Gemini y otros.
 - **Qué trae:** skills de brainstorming, planificación, desarrollo dirigido
@@ -78,7 +79,7 @@ Antes de instalar nada, comprueba estos 5 puntos:
 - **Qué es:** un catálogo de 93 plugins con 199 agentes, 185 skills y 103
   comandos para Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub
   Copilot y Pi.
-- **Por qué es fiable:** ≈43.000 estrellas, licencia MIT, mantenimiento
+- **Por qué es fiable:** 43.418 estrellas (10 de diciembre de 2026), licencia MIT, mantenimiento
   activo (últimos commits en diciembre de 2026), 88 contribuidores.
 - **Qué trae:** de todo: Python, JavaScript, revisión de código, tests,
   infraestructura, seguridad. Es un catálogo, no un método: instala solo el
@@ -92,8 +93,10 @@ Antes de instalar nada, comprueba estos 5 puntos:
 - **Enlace:** [github.com/ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
 - **Qué es:** una colección instalable con 864 archivos `SKILL.md` más
   enlaces a más skills.
-- **Por qué es fiable:** 81.028 estrellas y 10.061 forks (datos de la API de
-  GitHub a 5 de diciembre de 2026), licencia Apache-2.0 según su README.
+- **Por qué es fiable:** 81.379 estrellas y 10.211 forks (datos de la API de
+  GitHub a 10 de diciembre de 2026), licencia Apache-2.0 declarada en su
+  README (no hay archivo LICENSE en la raíz del repo; cada skill puede
+  tener su propia licencia: compruébala en su carpeta).
 - **Qué trae:** skills de todo tipo, organizadas por categoría, listas para
   instalar.
 - **Aviso:** con 864 skills, la tentación es instalar demasiadas. Elige 3–5

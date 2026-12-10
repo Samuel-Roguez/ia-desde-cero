@@ -49,10 +49,12 @@ invitación). No es necesario para usar Muse ni cambia los precios.
 | Plan | Precio | Qué incluye |
 |---|---|---|
 | Gratis | 0 $ | Uso semanal con límite. Modelo Muse Spark. |
-| Power | 20 $/mes | Más uso semanal. Modelo Muse Wonder. Llamadas a negocios (10/día). |
-| Maximum | 100 $/mes | Mucho más uso semanal. Modelo Muse Wonder. Llamadas a negocios (20/día). |
+| Power | 20 $/mes | Más uso semanal. Modelo Muse Wonder. Llamadas a negocios de EE. UU. (10/día). |
+| Maximum | 100 $/mes | Mucho más uso semanal. Modelo Muse Wonder. Llamadas a negocios de EE. UU. (20/día). |
 
 Precios según la página de ayuda de Meta, consultados en diciembre de 2026.
+Las llamadas a negocios funcionan de momento solo con negocios de
+Estados Unidos.
 El uso se renueva cada semana; si llegas al límite, esperas al reinicio o
 subes de plan. Las suscripciones se renuevan cada mes y se cancelan en la
 misma plataforma donde las compraste (App Store, Google Play o web).
@@ -106,11 +108,13 @@ países dan problemas después (pagos, idioma, soporte).
 está, espera al lanzamiento oficial y usa mientras tanto otro asistente de
 este repo.
 
-### 3. Añadir la tarjeta sin leer el límite del plan gratis
-El plan gratis tiene un límite semanal de uso. Si lo superas, el uso pasa a
-ser de pago. **Solución:** lee el límite en los ajustes de suscripción
-(muse.ai/subscriptions) antes de añadir la tarjeta y pon un recordatorio para
-revisar el consumo la primera semana.
+### 3. Pagar sin leer el límite del plan gratis
+El plan gratis tiene un límite semanal de uso, pero alcanzarlo no genera
+ningún cargo: simplemente esperas a que el límite se renueve o subes a un
+plan de pago si quieres más uso. Nadie te cobra por superar el límite.
+**Solución:** lee el límite en los ajustes de suscripción
+(muse.ai/subscriptions) antes de pagar y pon un recordatorio para revisar
+el consumo la primera semana.
 
 ### 4. Conectar todas las cuentas el primer día
 Cada conexión es un permiso que le das. Conectar el correo, el calendario, las
@@ -131,7 +135,7 @@ fechas con este presupuesto") y revisa cada resultado antes de darlo por bueno.
 - Extensión de Chrome: [muse.ai/chrome-extension](https://muse.ai/chrome-extension)
 - Suscripciones: [muse.ai/subscriptions](https://muse.ai/subscriptions)
 - [Anuncio oficial de Meta: Muse llega a España](https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/) (7 de diciembre de 2026: disponibilidad en España en iOS, Android, muse.ai y WhatsApp, mayores de 18 años)
-- Ayuda de Meta sobre suscripciones de Muse (precios)
+- Ayuda de Meta sobre suscripciones de Muse (precios): [meta.com/help/subscriptions](https://www.meta.com/help/subscriptions/1021145227643680/)
 
 ---
 

@@ -1,6 +1,6 @@
 # Grok — guía rápida para empezar
 
-> Última revisión: 9 de diciembre de 2026. xAI cambió los planes dos veces en
+> Última revisión: 10 de diciembre de 2026. xAI cambió los planes dos veces en
 > 2026: verifica el precio actual en grok.com antes de pagar.
 
 ## Qué es
@@ -28,12 +28,12 @@ para quienes ya los tenían; si cambias de plan, el cambio es permanente.
 
 | Plan | Precio | Qué incluye |
 |---|---|---|
-| Gratis | 0 $ | Chat con límites, búsqueda web y en X en tiempo real, modo voz, conectores. |
-| Plus | 8 $/mes (80 $/año) | Más uso, Grok Build, acceso a la API, Cursor, marca de verificación en X, menos anuncios. |
+| Gratis | 0 $ | Chat con límites, búsqueda web y en X en tiempo real, modo voz, conectores, Grok Build e Imagine limitados. |
+| Plus | 8 $/mes (80 $/año) | Más uso, Grok Build completo (antes Cursor), marca de verificación en X, menos anuncios. |
 | Premium | 30 $/mes (300 $/año) | 4 veces el uso de Plus, Grok Bot, últimos modelos, generación de imagen y vídeo, beneficios de X Premium+. |
 | Super | 100 $/mes (1.000 $/año) | 15 veces el uso de Plus, vídeos 1080p, prioridad en horas punta. |
 | Ultra | 200 $/mes (2.000 $/año) | 50 veces el uso de Plus, máximos límites, acceso anticipado. |
-| Grok Business | 30 $/usuario/mes | Para equipos: gestión de asientos y facturación conjunta. |
+| Grok Business | desde 30 $/usuario/mes | Para equipos: asientos Premium (30 $), Super (100 $) o Ultra (200 $), con gestión y facturación conjunta. |
 | API de xAI | Pago por uso | Para desarrolladores: se paga por token (p. ej., Grok 4.7: 2 $ por millón de tokens de entrada, 6 $ de salida). |
 
 Precios según la página de precios de xAI (x.ai/pricing y grok.com/pricing),
@@ -44,24 +44,28 @@ la comisión de la tienda.
 ## Qué puedes conectar
 
 Conectores de Grok (correo, calendario y otras apps según el plan), y tu
-cuenta de X. Grok Build, el modo agente, está disponible desde Plus.
+cuenta de X. Grok Build, el modo agente, está limitado en el plan gratis y
+completo desde Plus.
 
 ## Qué puede hacer
 
 - Responder con información en tiempo real de la web y de X.
 - Conversar por voz y generar imágenes y vídeos (Imagine).
 - Ejecutar tareas como agente con Grok Bot (Premium en adelante) y Grok Build
-  (desde Plus).
+  (limitado en Gratis, completo desde Plus).
 - Escribir y revisar código, y alojar pequeñas apps.
 
 ## Qué NO puede hacer
 
-- El plan **no cambia el modelo**: el mismo modelo está en gratis y en pago.
-  La suscripción compra uso, no un modelo mejor. Lo dice la propia FAQ de xAI.
+- El plan compra sobre todo **uso**, pero también cambia el acceso a los
+  modelos más recientes: Premium incluye los últimos modelos y Ultra los más
+  potentes; en Gratis y Plus el acceso a modelos es más limitado.
 - El plan gratis tiene límites diarios ajustados y no incluye las funciones de
   razonamiento más nuevas.
 - Grok Bot no está en el plan gratis ni en Plus: es de Premium en adelante.
-- Los compañeros de IA (companions) solo están en la app de iOS.
+- Los compañeros de IA (companions) en 3D ya no están disponibles: xAI
+  anunció su retirada el 24 de julio de 2026 y se retiraron en septiembre
+  de 2026.
 - No es infalible: verifica lo importante, sobre todo cifras y noticias.
 
 ## 5 errores típicos de principiante
@@ -78,11 +82,13 @@ El mismo plan puede costar más comprado en la App Store o Google Play por la
 comisión de la tienda.
 **Solución:** compara el precio en grok.com y en la tienda antes de pagar.
 
-### 3. Creer que pagar mejora el modelo
-Pagar te da más uso, más velocidad y más funciones. No te da un Grok más
-listo: el modelo es el mismo.
+### 3. Creer que pagar solo cambia el modelo
+Pagar compra sobre todo uso: más mensajes, más velocidad y más funciones.
+Además, los planes Premium y Ultra dan acceso a los modelos más recientes,
+que no están en Gratis ni Plus. Pero el salto principal es de uso, no de
+inteligencia.
 **Solución:** si el plan gratis te cubre, no pagues. Paga solo cuando te
-quedes sin uso o necesites Grok Bot o Build.
+quedes sin uso o necesites Grok Bot, Build completo o los últimos modelos.
 
 ### 4. Esperar Grok Bot en el plan gratis
 Grok Bot es un agente aparte, no el chat. No viene en Gratis ni en Plus.
@@ -99,7 +105,7 @@ mal un hilo de X.
 - Web oficial: [grok.com](https://grok.com)
 - Precios: [grok.com/pricing](https://grok.com/pricing) y [x.ai/pricing](https://x.ai/pricing)
 - xAI: [x.ai](https://x.ai)
-- Documentación de la API: [docs.x.ai](https://docs.x.ai)
+- Documentación de la API: [docs.grok.com](https://docs.grok.com)
 
 ---
 

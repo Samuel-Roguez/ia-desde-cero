@@ -54,6 +54,7 @@ menudo: **verifica el precio actual en la página oficial antes de pagar**.
 |---|---|---|
 | 9 de diciembre de 2026 | Enlaces oficiales, planes y precios de las 4 guías; estrellas y licencias de los repos de skills; guía de agentes locales y lista de fuentes de mejores prácticas | 16 de diciembre de 2026 |
 | 10 de diciembre de 2026 | Guía de Muse: disponibilidad en España desde el 7 de diciembre verificada en el anuncio oficial de Meta; código de invitación con transparencia y ruta de canje verificada en la app de Android | 16 de diciembre de 2026 |
+| 10 de diciembre de 2026 | Auditoría factual completa de todo el repo: enlaces comprobados y afirmaciones verificadas contra fuentes oficiales; correcciones en las guías de Muse, ChatGPT, Grok, Dots y agentes locales, en errores comunes, en las fuentes y en el monitoreo | 16 de diciembre de 2026 |
 
 Cada revisión actualiza esta tabla. Cómo se vigila el repo: [MONITOREO.md](MONITOREO.md).
 

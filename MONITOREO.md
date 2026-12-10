@@ -8,29 +8,35 @@
 
 | Qué | Cómo | Cada cuánto |
 |---|---|---|
-| Enlaces externos vivos | GitHub Actions con lychee (ver abajo) | Semanal (lunes 09:00 UTC) y en cada pull request |
-| Enlaces internos entre archivos | lychee (misma comprobación) | Semanal |
+| Enlaces externos vivos | Revisión manual semanal (el workflow de lychee está pendiente de activar, ver abajo) | Semanal |
+| Enlaces internos entre archivos | Revisión manual semanal (misma comprobación) | Semanal |
 | Precios y planes de las guías | Revisión manual: se abren las páginas oficiales de precios de Muse, ChatGPT, Dots y Grok | Semanal |
 | Estrellas y licencias de los repos de skills | Revisión manual: se abren las páginas de GitHub de los 4 repos de [fuentes-fiables.md](fuentes-fiables.md) | Semanal |
 | Versiones citadas (Hermes, Ollama, LM Studio) | Revisión manual: se comprueba la versión actual en la web oficial | Semanal |
 | Disponibilidad por países (Muse, Dots) | Revisión manual: se comprueba si hay anuncios nuevos de lanzamiento | Semanal |
 
-## Comprobación automática de enlaces
+## Comprobación automática de enlaces (pendiente de activar)
 
-El workflow [`.github/workflows/comprobar-enlaces.yml`](.github/workflows/comprobar-enlaces.yml)
-usa [lychee](https://github.com/lycheeverse/lychee) (herramienta pública de
-código abierto) para comprobar todos los enlaces de los archivos Markdown:
+El workflow `.github/workflows/comprobar-enlaces.yml` está preparado pero
+**todavía no está activo en el repo**: falta añadirlo a la carpeta
+`.github/workflows/`. Hasta que se active, la comprobación de enlaces se
+hace a mano en la revisión semanal (ver la checklist de abajo).
 
-- **Cuándo corre:** cada lunes a las 09:00 UTC y manualmente cuando se quiera
-  (botón "Run workflow").
-- **Qué hace:** pide cada enlace y marca los que devuelven error o no
-  responden. No modifica ningún archivo.
-- **Secretos:** ninguno. El workflow no usa credenciales ni tokens.
+Cuando se active, usará [lychee](https://github.com/lycheeverse/lychee)
+(herramienta pública de código abierto) para comprobar todos los enlaces de
+los archivos Markdown:
+
+- **Cuándo correrá:** cada lunes a las 09:00 UTC y manualmente cuando se
+  quiera (botón "Run workflow").
+- **Qué hará:** pedirá cada enlace y marcará los que devuelvan error o no
+  respondan. No modificará ningún archivo.
+- **Secretos:** ninguno. El workflow no usará credenciales ni tokens.
 
 ## Qué pasa cuando algo falla
 
-1. **El workflow avisa:** la comprobación semanal falla y queda registrada
-   en la pestaña Actions del repo.
+1. **La comprobación avisa:** la revisión semanal detecta el fallo (y,
+   cuando el workflow esté activo, quedará registrado en la pestaña
+   Actions del repo).
 2. **Se marca como desactualizado:** se añade una nota `⚠️ Desactualizado
    desde <fecha>` en la sección afectada de la guía, para que nadie use un
    dato roto.
@@ -48,7 +54,7 @@ código abierto) para comprobar todos los enlaces de los archivos Markdown:
 - [ ] Abrir grok.com/pricing: ¿cambió algún plan?
 - [ ] Abrir openai.com/index/introducing-dots: ¿cambió el acceso a Dots?
 - [ ] Abrir los 4 repos de skills: ¿cambiaron estrellas, licencia o último commit?
-- [ ] Abrir hermes-agent.nousresearch.com, ollama.com y lmstudio.ai: ¿hay
+- [ ] Abrir hermesagent.com, ollama.com y lmstudio.ai: ¿hay
       versión nueva que cambie la guía?
 - [ ] Actualizar la tabla de **Última revisión** del README con la fecha y
       lo revisado.
@@ -65,4 +71,5 @@ código abierto) para comprobar todos los enlaces de los archivos Markdown:
 
 | Fecha | Qué se revisó |
 |---|---|
-| 9 de diciembre de 2026 | Primera versión del documento y del workflow. Sin incidencias. |
+| 9 de diciembre de 2026 | Primera versión del documento. El workflow de lychee quedó preparado pero pendiente de añadir al repo. |
+| 10 de diciembre de 2026 | Auditoría factual completa del repo: enlaces comprobados, precios y planes verificados contra las fuentes oficiales y correcciones aplicadas en las guías. El workflow de lychee sigue pendiente de activar. |

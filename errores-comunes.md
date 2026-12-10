@@ -1,6 +1,6 @@
 # Errores comunes al empezar con un asistente de IA
 
-> Última revisión: 9 de diciembre de 2026.
+> Última revisión: 10 de diciembre de 2026.
 
 Estos 8 fallos se repiten en todos los asistentes (Muse, ChatGPT, Dots, Grok).
 Si solo lees un archivo de este repo, que sea este.
@@ -48,8 +48,9 @@ qué va a hacer antes de aceptar.
 ## 4. Pagar el plan equivocado el primer día
 
 **El fallo:** suscribirse al plan de pago antes de probar el gratis, o pagar
-por una función que está en otro plan (el modo agente de ChatGPT no está en
-Go; Grok Bot no está en el plan gratis de Grok).
+por una función que está en otro plan (el modo agente completo de ChatGPT
+no está en Go —solo acceso limitado en escritorio—; Grok Bot no está en el
+plan gratis de Grok).
 
 **Por qué es un problema:** pagas por algo que no necesitabas o que no
 incluye lo que querías. Y cambiar de plan a veces es permanente.

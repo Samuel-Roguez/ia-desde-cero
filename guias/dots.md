@@ -1,6 +1,6 @@
 # Dots — guía rápida para empezar
 
-> Última revisión: 9 de diciembre de 2026. Producto en despliegue gradual:
+> Última revisión: 10 de diciembre de 2026. Producto en despliegue gradual:
 > la disponibilidad varía por cuenta y región. Verifica en tu cuenta antes de
 > pagar por él.
 
@@ -17,8 +17,8 @@ en la nube y su propio navegador: abre páginas, rellena formularios, hace
 edits y te cuenta cuando termina. Le encargas responsabilidades continuas
 ("vigila esto cada semana", "prepárame esto antes de cada reunión") y él las
 lleva adelante entre conversaciones. Funciona con la familia GPT-6: GPT-6
-Astra y, desde el 3 de noviembre de 2026, también GPT-6.1 Terra según la
-tarea. Requiere tener 18 años o más.
+Astra y también GPT-6.1 Terra según la tarea (la familia se amplió con
+Terra a finales de octubre de 2026). Requiere tener 18 años o más.
 
 Se presentó en el DevDay de OpenAI el 29 de septiembre de 2026.
 
@@ -64,7 +64,8 @@ Dots conecta con más de 4.000 aplicaciones a través de plugins, y aprende tus
 prioridades de tus conversaciones y de las apps que conectes. Puedes
 hablar con él en ChatGPT, Slack y Microsoft Teams, y (en beta para un
 número limitado de usuarios Pro de EE. UU., Canadá y México) escribirle por
-iMessage o RCS.
+iMessage o RCS. Desde el 8 de diciembre de 2026 también puedes escribirle
+por correo (Dotmail), en despliegue gradual empezando por Pro y Business.
 
 ## Qué puede hacer
 
@@ -115,9 +116,9 @@ revisa los permisos de vez en cuando.
 ## No confundir: otros productos llamados Dots
 
 - **dots de feder-cr** (GitHub): agente web autoalojado y de código abierto
-  (MIT) que automatiza tareas con un Firefox modificado. Necesitas tu propia
-  clave de OpenRouter. Su README dice "Not affiliated with OpenAI". No es el
-  Dots de OpenAI.
+  (MIT) con un Firefox modificado y modelos de OpenRouter, recogido en la
+  lista awesome-dots de feder-cr ("Unofficial. Not affiliated with or
+  endorsed by OpenAI"). No es el Dots de OpenAI.
 - **OpenDot** ([opendot.live](https://opendot.live)): app gratuita y de código
   abierto (MIT) para Mac y Windows que te da un equipo de asistentes llamados
   Dots, cada uno con un trabajo. No es el Dots de OpenAI.
