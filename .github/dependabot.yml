@@ -1,0 +1,10 @@
+# Dependabot: propone actualizaciones de las acciones de GitHub Actions
+# cuando salen versiones nuevas. Como el workflow fija las acciones por
+# huella SHA, Dependabot abre un pull request con la huella nueva y su
+# versión, para que una persona lo revise antes de aceptarlo.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
