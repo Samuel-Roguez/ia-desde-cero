@@ -32,8 +32,9 @@ de Facebook, Instagram y WhatsApp. Son productos distintos.
 
 ### Código de invitación (opcional)
 
-Si te registras, puedes canjear un código de invitación en Ajustes durante
-las primeras 48 horas: en la app, Ajustes → Redeem token; en la web,
+Si te registras, puedes canjear un código de invitación durante las primeras
+48 horas: en la app, Configuración → Canjea código de recomendación (ruta
+verificada en la app de Android el 10 de diciembre de 2026); en la web,
 Ajustes → General → Uso → Redeem invite code.
 
 El mío es 27761C (https://muse.ai/join). Transparencia: si lo canjeas,
