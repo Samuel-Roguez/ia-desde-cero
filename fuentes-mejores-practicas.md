@@ -22,7 +22,7 @@
 
 - **Web y descargas** — [muse.ai](https://muse.ai) — Página principal,
   descargas y extensión de Chrome.
-- **Planes y suscripciones** — [muse.ai/subscriptions](https://muse.ai/subscriptions) —
+- **Planes y suscripciones** — [meta.com/help/subscriptions](https://www.meta.com/help/subscriptions/1021145227643680/) —
   Qué incluye cada plan y sus límites.
 - **App para Mac** — [ai.meta.com/muse/download](https://ai.meta.com/muse/download) —
   Descarga oficial de la app de escritorio para Mac.
