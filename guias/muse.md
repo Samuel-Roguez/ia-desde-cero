@@ -133,7 +133,6 @@ fechas con este presupuesto") y revisa cada resultado antes de darlo por bueno.
 - Web oficial: [muse.ai](https://muse.ai)
 - Descarga para Mac: [ai.meta.com/muse/download](https://ai.meta.com/muse/download/)
 - Extensión de Chrome: [muse.ai/chrome-extension](https://muse.ai/chrome-extension)
-- Suscripciones: [muse.ai/subscriptions](https://muse.ai/subscriptions)
 - [Anuncio oficial de Meta: Muse llega a España](https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/) (7 de diciembre de 2026: disponibilidad en España en iOS, Android, muse.ai y WhatsApp, mayores de 18 años)
 - Ayuda de Meta sobre suscripciones de Muse (precios): [meta.com/help/subscriptions](https://www.meta.com/help/subscriptions/1021145227643680/)
 
