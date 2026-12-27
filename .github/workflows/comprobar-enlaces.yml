@@ -27,7 +27,6 @@ jobs:
           args: >-
             --verbose
             --no-progress
-            --exclude-mail
             README.md
             guias/*.md
             errores-comunes.md
